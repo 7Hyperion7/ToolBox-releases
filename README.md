@@ -1,3 +1,2 @@
 # ToolBox-releases
-# Only download portable.
-# At the moment the normal variant gets falsely flagged as malware!
+# Only download ToolBox 0.10.2 and up older versions might have problems
